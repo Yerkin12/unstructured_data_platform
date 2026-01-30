@@ -1,0 +1,32 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Byte-code files
+*.pyc
+__pycache__/
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Build artifacts
+*.egg-info/
+dist/
+build/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# MinIO and Postgres data volumes
+minio_data/
+postgres_data/
+
+# Log files
+*.log
+
+# Airflow specific
+dags/*.py # Dynamically generated DAGs

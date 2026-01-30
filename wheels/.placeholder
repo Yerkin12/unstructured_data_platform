@@ -1,0 +1,7 @@
+# This directory is intended for pre-downloaded Python wheel (.whl) files.
+# For the air-gapped installation to work, all dependencies listed in
+# requirements.txt must be downloaded and placed in this folder.
+
+# Example:
+# You would run `pip download -r requirements.txt -d ./wheels` on a machine
+# with internet access to populate this directory.
